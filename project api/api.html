@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katalog Drakor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800 min-h-screen">
+    <header class="bg-white border-b border-gray-200">
+      <div
+        class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
+      >
+        <h1 class="text-xl font-bold text-gray-900">Katalog Drakor</h1>
+
+        <div class="flex gap-2">
+          <input
+            type="text"
+            id="inputCari"
+            placeholder="Cari judul drakor..."
+            class="bg-white border border-gray-300 rounded-md px-3 py-1.5 text-sm focus:outline-none focus:border-blue-500 w-full sm:w-56"
+          />
+          <button
+            id="btnRefresh"
+            class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-4 py-1.5 rounded-md cursor-pointer"
+          >
+            Refresh
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-6">
+      <p id="loading" class="text-center text-gray-500 py-10 text-sm">
+        Memuat data...
+      </p>
+      <p
+        id="errorMsg"
+        class="hidden text-center text-red-600 py-10 text-sm"
+      ></p>
+
+      <div
+        id="listDrakor"
+        class="hidden grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"
+      ></div>
+
+      <p id="kosong" class="hidden text-center text-gray-500 py-10 text-sm">
+        Drakor tidak ditemukan.
+      </p>
+    </main>
+
+    <script src="scripted.js"></script>
+  </body>
+</html>
